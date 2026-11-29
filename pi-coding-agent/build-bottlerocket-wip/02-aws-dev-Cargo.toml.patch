@@ -1,0 +1,16 @@
+diff --git a/variants/aws-dev/Cargo.toml b/variants/aws-dev/Cargo.toml
+index a1f27c7..e67fbac 100644
+--- a/variants/aws-dev/Cargo.toml
++++ b/variants/aws-dev/Cargo.toml
+@@ -39,11 +39,6 @@ included-packages = [
+     "docker-cli-29",
+     "docker-engine-29",
+     "docker-init",
+-# tools
+-    "login",
+-    "iputils",
+-    "strace",
+-    "chrony-tools",
+ ]
+ 
+ [lib]

@@ -1,0 +1,8 @@
+diff --git a/Infra.toml b/Infra.toml
+new file mode 100644
+index 0000000..70b09e5
+--- /dev/null
++++ b/Infra.toml
+@@ -0,0 +1,2 @@
++[aws]
++regions = ["us-east-2"]
